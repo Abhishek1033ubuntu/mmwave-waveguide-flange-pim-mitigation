@@ -1,5 +1,12 @@
 # Millimeter-Wave Waveguide & Flange Boundary / PIM Optimizer (30 &ndash; 110 GHz)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6913--096X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-6913-096X)
+[![Frequency Band](https://img.shields.io/badge/Band-30--110%20GHz%20(WR--28%20to%20WR--10)-007EC6)](https://standards.ieee.org/ieee/1785.1/11485/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Hardware%20POC-To%20Be%20Experimentally%20POC'd-orange)](#)
+[![AI Collaboration](https://img.shields.io/badge/AI%20Partner-Google%20Gemini-4285F4?logo=googlegemini&logoColor=white)](https://gemini.google.com/)
+
 **Author:** Abhishek Singh  
 **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)  
 **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)  
@@ -45,3 +52,28 @@ At these frequencies, two coupled boundary effects degrade transmission loss and
 * [What is a Choke Flange? (RF Essentials)](https://rfessentials.com/resources/rf-glossary/choke-flange/)
 * [What is Gold Plating (Waveguide)? (RF Essentials)](https://rfessentials.com/resources/rf-glossary/gold-plating-waveguide/)
 * [Why Use Waveguide Components in Millimeter Wave Systems (Dolph Microwave)](https://www.dolphmicrowave.com/default/why-use-waveguide-components-in-millimeter-wave-systems/)
+
+---
+
+## 5. Repository Structure
+
+## Repository Structure
+
+```text
+mmwave-waveguide-flange-pim-mitigation/
+├── LICENSE                                  # MIT License (Copyright (c) 2026 Abhishek Singh)
+├── CITATION.cff                             # Author metadata, ORCID, and software citation file
+├── README.md                                # Case study, boundary stack, tolerance budget, and POC plan
+├── waveguide_flange_optimizer.py            # Core 30-110 GHz surface impedance, raised-rim, choke & S11 engine
+├── run_standalone_benchmarks.py             # Multi-band sweep runner (WR-28 to WR-10) & tolerance audit
+└── results/
+    ├── broadband_mmwave_flange_results.csv  # 340-point sweep data (joint loss & IM3 across 30-110 GHz)
+    └── broadband_mmwave_flange_30_110ghz.png # Two-panel insertion loss & IM3 comparison plot
+```
+
+## ⚡ Support
+
+| Platform | Link |
+| :--- | :--- |
+| **PayPal** | [![PayPal](https://img.shields.io/badge/Donate-PayPal-blue.svg?logo=paypal)](https://www.paypal.me/Abhishek1033ubuntu) |
+| **GitHub Sponsors** | [![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa.svg?logo=github)](https://github.com/sponsors/Abhishek1033ubuntu) |
