@@ -8,7 +8,7 @@
 [![AI Collaboration](https://img.shields.io/badge/AI%20Partner-Google%20Gemini-4285F4?logo=googlegemini&logoColor=white)](https://gemini.google.com/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24628056-blue?style=for-the-badge&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.24628056)  
 
-**Author:** Abhishek Singh  
+**Author:** Abhishek Singh | UIDAI: 9414 9122 9013   
 **ORCID:** [https://orcid.org/0009-0004-6913-096X](https://orcid.org/0009-0004-6913-096X)  
 **GitHub:** [https://github.com/Abhishek1033ubuntu](https://github.com/Abhishek1033ubuntu)  
 **License:** MIT License  
