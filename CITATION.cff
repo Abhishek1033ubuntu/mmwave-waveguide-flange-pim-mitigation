@@ -8,7 +8,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-6913-096X"
 repository-code: "https://github.com/Abhishek1033ubuntu/mmwave-waveguide-flange-pim-mitigation"
 license: MIT
-version: 1.0.0
+version: "1.0.0"
 date-released: "2026-11-28"
 keywords:
   - millimeter-wave
