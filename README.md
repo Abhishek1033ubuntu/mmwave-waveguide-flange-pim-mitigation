@@ -57,19 +57,23 @@ At these frequencies, two coupled boundary effects degrade transmission loss and
 
 ## 5. Repository Structure
 
-## Repository Structure
-
 ```text
 mmwave-waveguide-flange-pim-mitigation/
-├── LICENSE                                  # MIT License (Copyright (c) 2026 Abhishek Singh)
-├── CITATION.cff                             # Author metadata, ORCID, and software citation file
-├── README.md                                # Case study, boundary stack, tolerance budget, and POC plan
-├── waveguide_flange_optimizer.py            # Core 30-110 GHz surface impedance, raised-rim, choke & S11 engine
-├── run_standalone_benchmarks.py             # Multi-band sweep runner (WR-28 to WR-10) & tolerance audit
-└── results/
-    ├── broadband_mmwave_flange_results.csv  # 340-point sweep data (joint loss & IM3 across 30-110 GHz)
-    └── broadband_mmwave_flange_30_110ghz.png # Two-panel insertion loss & IM3 comparison plot
+├── docs/
+│   └── Full_Technical_Project_Report.md
+├── results/
+│   ├── broadband_mmwave_flange_results.csv
+│   └── broadband_mmwave_flange_30_110ghz.png
+├── CHANGELOG.md
+├── CITATION.cff
+├── LICENSE
+├── README.md
+├── RELEASE_NOTES_v1.0.0.md
+├── run_standalone_benchmarks.py
+└── waveguide_flange_optimizer.py
 ```
+
+---
 
 ## ⚡ Support
 
