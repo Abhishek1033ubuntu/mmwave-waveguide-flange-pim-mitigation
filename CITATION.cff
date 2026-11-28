@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Millimeter-Wave Waveguide & Flange Boundary / PIM Optimizer (30 - 110 GHz)"
+message: "If you use this software or analytical framework, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Abhishek
+    family-names: Singh
+    orcid: "https://orcid.org/0009-0004-6913-096X"
+repository-code: "https://github.com/Abhishek1033ubuntu/mmwave-waveguide-flange-pim-mitigation"
+license: MIT
+version: 1.0.0
+date-released: "2026-11-28"
+keywords:
+  - millimeter-wave
+  - rectangular-waveguide
+  - passive-intermodulation
+  - waveguide-flange
+  - choke-flange
+  - surface-impedance
